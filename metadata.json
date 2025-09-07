@@ -1,5 +1,5 @@
 {
-  "name": "Gemini To-Do List",
+  "name": "GoalPlan",
   "description": "An intelligent to-do list application that takes a user's goal and uses the Gemini API to generate a structured list of actionable tasks.",
   "requestFramePermissions": []
 }
